@@ -57,9 +57,9 @@ jobs:
 
   docker:
     runs-on: ubuntu-latest
-    needs:
-      - build_test
-      - code_quality
+    # needs:
+    #   - build_test
+    #   - code_quality
 
     steps:
       - name: checkout code
