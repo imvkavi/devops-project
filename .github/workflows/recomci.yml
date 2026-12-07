@@ -86,5 +86,5 @@ jobs:
           file: src/recommendation/Dockerfile
           push: true
           tags: |
-            887762371865.dkr.ecr.us-east-1.amazonaws.com/kavi-private-app/recommendation:${{ github.run_id }}
+            887762371865.dkr.ecr.us-east-1.amazonaws.com/kavi-private-app:${{ github.run_id }}
 
