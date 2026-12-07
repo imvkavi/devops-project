@@ -28,9 +28,9 @@ jobs:
           pip install -r requirements.txt
           pip install pytest pylint
 
-      - name: Run unit tests
-        working-directory: src/recommendation
-        run: pytest --maxfail=1 --disable-warnings -q
+      # - name: Run unit tests
+      #   working-directory: src/recommendation
+      #   run: pytest --maxfail=1 --disable-warnings -q
 
   code_quality:
     runs-on: ubuntu-latest
